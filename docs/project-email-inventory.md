@@ -7,8 +7,6 @@ Cet inventaire est en lecture seule. Aucun projet consommateur ne doit être mig
 | Projet | Transport repéré | Flux transactionnels candidats | Flux exclus ou à revoir | Décision initiale |
 |---|---|---|---|---|
 | EggscuseMe | Resend | Vérification, changement d’email, suppression de compte, expiration d’œufs | Aucun flux marketing confirmé dans le transport | Éligible après profils/templates |
-| homego | Resend | Authentification, support, alertes immobilières attendues | Composant newsletter | Migrer les flux transactionnels seulement |
-| hyrun | Resend | Authentification et sécurité de compte | Préférences promotionnelles/marketing | Migrer l’authentification seulement au premier passage |
 | jobio | Resend | Authentification, rappels de facturation, opportunité entrante | Newsletter et emails composés manuellement à qualifier | Migrer auth/rappels ; revue séparée du reste |
 | moodday | Resend | Authentification, invitations d’aidants, événements de compte | Newsletter ; contenu potentiellement sensible | Éligible avec revue renforcée et templates minimisés |
 | mycryptopilot | Resend | Invitations et événements de compte | Newsletter ; contenu financier éventuel | Éligible après revue du contenu et de la finalité |
@@ -18,7 +16,6 @@ Cet inventaire est en lecture seule. Aucun projet consommateur ne doit être mig
 | parigo | Resend détecté | Partage de playlists/catégories | Autres usages non établis | Éligible après validation propriétaire/domaine |
 | yodev-ads | Resend | Alertes opérationnelles Google Ads et notifications système | Aucun marketing identifié dans le transport | Premier client interne recommandé après canari Mail |
 | yodev | Resend direct | Notification interne du formulaire de contact | Aucun marketing via cette route | Candidat interne, expéditeur Yodev |
-| portfolio-caro | Resend direct | Notification de formulaire de contact | Aucun marketing établi | Candidat selon propriétaire réel du domaine |
 | portfolio-loic | Resend direct | Notification de formulaire de contact | Aucun marketing établi | Candidat selon propriétaire réel du domaine |
 | portfolio-yoann | Resend direct | Notification de formulaire de contact | Aucun marketing établi | Candidat interne Yodev |
 | weil-associes | Nodemailer/SMTP | Notification de formulaire de contact | Aucun marketing établi | Candidat selon accord du propriétaire |
